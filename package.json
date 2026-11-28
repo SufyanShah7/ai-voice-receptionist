@@ -1,0 +1,26 @@
+{
+  "name": "ai-voice-receptionist",
+  "version": "1.0.0",
+  "description": "AI voice receptionist that answers calls in English and Urdu, books appointments and summarises every call. Runs on free tiers.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test/run-tests.js && node test/echo.test.mjs",
+    "preview": "node --env-file=test/preview.env src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "@google/genai": "^3.6.1",
+    "@ricky0123/vad-web": "^0.0.31",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "node-edge-tts": "^1.2.12",
+    "ws": "^8.18.0"
+  },
+  "license": "MIT",
+  "author": "Sufyan Shah"
+}

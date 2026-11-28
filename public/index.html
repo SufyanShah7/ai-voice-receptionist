@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#081A1E" />
+  <title>Switchboard</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'><rect width='34' height='34' rx='9' fill='%23081A1E'/><circle cx='10' cy='10' r='4.5' fill='none' stroke='%23F3C46B' stroke-width='2.5'/><circle cx='24' cy='24' r='4.5' fill='none' stroke='%23F3C46B' stroke-width='2.5'/><path d='M13 13c5-.5 3 9.5 8 8' fill='none' stroke='%23FF7A59' stroke-width='2.5' stroke-linecap='round'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/app.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#/calls" aria-label="Switchboard home">
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+          <circle cx="9" cy="9" r="5" fill="none" stroke="#F3C46B" stroke-width="2.5"></circle>
+          <circle cx="25" cy="25" r="5" fill="none" stroke="#F3C46B" stroke-width="2.5"></circle>
+          <path class="brand-cord" d="M12.5 12.5C18 12 16 22 21.5 21.5" fill="none" stroke="#FF7A59" stroke-width="2.5" stroke-linecap="round"></path>
+        </svg>
+        <span>
+          <span class="brand-name">Switchboard</span>
+          <span class="brand-sub" id="brandSub">AI phone agent</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Sections">
+        <a href="#/calls" data-route="calls">Live board</a>
+        <a href="#/test" data-route="test">Test line</a>
+        <a href="#/campaigns" data-route="campaigns">Campaigns</a>
+        <a href="#/bookings" data-route="bookings">Bookings <span class="badge" id="msgBadge" hidden></span></a>
+        <a href="#/agent" data-route="agent">Agent</a>
+        <a href="#/setup" data-route="setup">Setup <span class="dot-warn" id="setupWarn" hidden aria-label="needs attention"></span></a>
+      </nav>
+
+      <div class="lines" aria-live="polite">
+        <span class="lamps" id="lamps" aria-hidden="true"></span>
+        <span class="lines-note" id="linesNote">No one on the line</span>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1"></main>
+    <footer class="foot" id="railFoot"></footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
