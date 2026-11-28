@@ -4,6 +4,14 @@ Switchboard answers the phone for a small business, talks to callers naturally i
 
 It runs on your own computer and works on **free tiers only**. The demo business is a made-up dental clinic, *Roshan Smile Clinic*, with a receptionist called **Sofia**.
 
+## Demo
+
+[![Sofia answering a call in Urdu](docs/demo-preview.gif)](docs/demo-urdu.mp4)
+
+▶ **Watch with sound:** [Urdu call](docs/demo-urdu.mp4) · [English call](docs/demo-english.mp4)
+
+The recordings are real, unedited calls through the browser test line. The pauses are Sofia listening and thinking.
+
 ![Live board: callers patched through to Sofia, with how today's calls ended](docs/live-board.png)
 
 ## What it does
